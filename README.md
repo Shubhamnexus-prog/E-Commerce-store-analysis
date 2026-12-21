@@ -8,7 +8,8 @@ An interactive dashboard was developed to help stakeholders monitor key performa
 
 ## 📊 Dashboard Preview
 
-![E-Commerce Sales Dashboa](Screenshot (81).png)
+![E-Commerce Sales Dashboa](dashboard.png)
+
 
 ## 🚀 Key Performance Indicators (KPIs)
 
